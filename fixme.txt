@@ -1,0 +1,2 @@
+rg -l 'The page was not found'
+rg -l 'Incompatible browser extension or network configuration'
