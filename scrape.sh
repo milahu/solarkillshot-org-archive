@@ -1,5 +1,10 @@
 #!/bin/sh
 
+cd "$(dirname "$0")"
+
+# for github-pages
+touch .nojekyll
+
 args=(
   circle-so-scraper
   --output .
